@@ -4,6 +4,8 @@
 
 # laser-melt-calculator-go
 
+[![ci](https://github.com/andrew-myers-collab/laser-melt-calculator-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/laser-melt-calculator-go/actions/workflows/ci.yml)
+
 A Go port of `laser-melt-calculator` (Python). Same formulas, same check IDs, same rounding, same exit codes,
 same results on the same synthetic data.
 
