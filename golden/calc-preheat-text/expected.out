@@ -1,0 +1,21 @@
+CASE C01  DEMO-TI-LIKE  P 150.0 W  v 700.0 mm/s  d 70.0 um  A 0.4
+CHECK IN010 info: preheat case; constant properties are less valid
+thermal_diffusivity            2.893e-06  m^2/s
+interaction_time               0.0001000  s
+thermal_time_constant          0.0001059  s
+t_i/tau                           0.9445  -
+diffusion_length                   34.02  um
+peclet_number                      8.470  -
+absorbed_power                     60.00  W
+peak_intensity                 7.795e+06  W/cm^2
+peak_intensity                     7.795  MW/cm^2
+mean_intensity                 3.370e+06  W/cm^2
+line_energy                       0.2143  J/mm
+track_fluence                      3.061  J/mm^2
+areal_energy_density               2.381  J/mm^2
+volumetric_energy_density          79.37  J/mm^3
+melt_enthalpy                      3.443  J/mm^3
+melt_energy_ratio                  9.220  -
+normalized_enthalpy                63.30  -
+
+Education only. Not machine settings. Not a safety clearance.

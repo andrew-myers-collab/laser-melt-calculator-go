@@ -1,0 +1,4 @@
+name,density_kg_m3,cp_J_kgK,k_W_mK,t_melt_C,latent_J_kg,note
+DEMO-STEEL-LIKE,7900,500,20,1430,270000,"illustrative, not for design"
+DEMO-AL-LIKE,2700,900,150,660,397000,"illustrative, not for design"
+DEMO-TI-LIKE,4400,550,7,1650,370000,"illustrative, not for design"

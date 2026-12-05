@@ -1,0 +1,7 @@
+name,density_kg_m3,cp_J_kgK,k_W_mK,t_melt_C,latent_J_kg,note
+DEMO-STEEL-LIKE,7900,500,20,1430,270000,"illustrative, not for design"
+DEMO-AL-LIKE,2700,900,150,660,397000,"illustrative, not for design"
+DEMO-TI-LIKE,4400,550,7,1650,370000,"illustrative, not for design"
+DEMO-BAD-ROW,7000,0,20,1400,1000,zero cp
+DEMO-MISSING,7000,500,,1400,1000,missing k
+DEMO-TEXT,7000,abc,20,1400,1000,not a number

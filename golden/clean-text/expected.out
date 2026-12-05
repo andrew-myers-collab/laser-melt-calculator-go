@@ -1,0 +1,115 @@
+CASE C01  DEMO-STEEL-LIKE  P 200.0 W  v 800.0 mm/s  d 80.0 um  A 0.35
+thermal_diffusivity            5.063e-06  m^2/s
+interaction_time               0.0001000  s
+thermal_time_constant          7.900e-05  s
+t_i/tau                            1.266  -
+diffusion_length                   45.00  um
+peclet_number                      6.320  -
+absorbed_power                     70.00  W
+peak_intensity                 7.958e+06  W/cm^2
+peak_intensity                     7.958  MW/cm^2
+mean_intensity                 3.440e+06  W/cm^2
+line_energy                       0.2500  J/mm
+track_fluence                      3.125  J/mm^2
+areal_energy_density               2.500  J/mm^2
+volumetric_energy_density          83.33  J/mm^3
+melt_enthalpy                      7.683  J/mm^3
+melt_energy_ratio                  3.796  -
+normalized_enthalpy                13.98  -
+
+CASE C02  DEMO-STEEL-LIKE  P 200.0 W  v 1600.0 mm/s  d 80.0 um  A 0.35
+thermal_diffusivity            5.063e-06  m^2/s
+interaction_time               5.000e-05  s
+thermal_time_constant          7.900e-05  s
+t_i/tau                           0.6329  -
+diffusion_length                   31.82  um
+peclet_number                      12.64  -
+absorbed_power                     70.00  W
+peak_intensity                 7.958e+06  W/cm^2
+peak_intensity                     7.958  MW/cm^2
+mean_intensity                 3.440e+06  W/cm^2
+line_energy                       0.1250  J/mm
+track_fluence                      1.562  J/mm^2
+areal_energy_density               1.250  J/mm^2
+volumetric_energy_density          41.67  J/mm^3
+melt_enthalpy                      7.683  J/mm^3
+melt_energy_ratio                  1.898  -
+normalized_enthalpy                9.883  -
+
+CASE C03  DEMO-AL-LIKE  P 300.0 W  v 1000.0 mm/s  d 100.0 um  A 0.1
+thermal_diffusivity            6.173e-05  m^2/s
+interaction_time               0.0001000  s
+thermal_time_constant          1.012e-05  s
+t_i/tau                            9.877  -
+diffusion_length                   157.1  um
+peclet_number                     0.8100  -
+absorbed_power                     30.00  W
+peak_intensity                 7.639e+06  W/cm^2
+peak_intensity                     7.639  MW/cm^2
+mean_intensity                 3.303e+06  W/cm^2
+line_energy                       0.3000  J/mm
+track_fluence                      3.000  J/mm^2
+areal_energy_density               2.500  J/mm^2
+volumetric_energy_density          62.50  J/mm^3
+melt_enthalpy                      2.615  J/mm^3
+melt_energy_ratio                  2.390  -
+normalized_enthalpy                3.949  -
+
+CASE C04  DEMO-AL-LIKE  P 300.0 W  v 2000.0 mm/s  d 100.0 um  A 0.1
+thermal_diffusivity            6.173e-05  m^2/s
+interaction_time               5.000e-05  s
+thermal_time_constant          1.012e-05  s
+t_i/tau                            4.938  -
+diffusion_length                   111.1  um
+peclet_number                      1.620  -
+absorbed_power                     30.00  W
+peak_intensity                 7.639e+06  W/cm^2
+peak_intensity                     7.639  MW/cm^2
+mean_intensity                 3.303e+06  W/cm^2
+line_energy                       0.1500  J/mm
+track_fluence                      1.500  J/mm^2
+areal_energy_density               1.250  J/mm^2
+volumetric_energy_density          31.25  J/mm^3
+melt_enthalpy                      2.615  J/mm^3
+melt_energy_ratio                  1.195  -
+normalized_enthalpy                2.792  -
+
+CASE C05  DEMO-TI-LIKE  P 150.0 W  v 700.0 mm/s  d 70.0 um  A 0.4
+thermal_diffusivity            2.893e-06  m^2/s
+interaction_time               0.0001000  s
+thermal_time_constant          0.0001059  s
+t_i/tau                           0.9445  -
+diffusion_length                   34.02  um
+peclet_number                      8.470  -
+absorbed_power                     60.00  W
+peak_intensity                 7.795e+06  W/cm^2
+peak_intensity                     7.795  MW/cm^2
+mean_intensity                 3.370e+06  W/cm^2
+line_energy                       0.2143  J/mm
+track_fluence                      3.061  J/mm^2
+areal_energy_density               2.381  J/mm^2
+volumetric_energy_density          79.37  J/mm^3
+melt_enthalpy                      5.561  J/mm^3
+melt_energy_ratio                  5.709  -
+normalized_enthalpy                29.22  -
+
+CASE C06  DEMO-TI-LIKE  P 150.0 W  v 1400.0 mm/s  d 70.0 um  A 0.4
+thermal_diffusivity            2.893e-06  m^2/s
+interaction_time               5.000e-05  s
+thermal_time_constant          0.0001059  s
+t_i/tau                           0.4723  -
+diffusion_length                   24.05  um
+peclet_number                      16.94  -
+absorbed_power                     60.00  W
+peak_intensity                 7.795e+06  W/cm^2
+peak_intensity                     7.795  MW/cm^2
+mean_intensity                 3.370e+06  W/cm^2
+line_energy                       0.1071  J/mm
+track_fluence                      1.531  J/mm^2
+areal_energy_density                 n/a  J/mm^2
+volumetric_energy_density            n/a  J/mm^3
+melt_enthalpy                      5.561  J/mm^3
+melt_energy_ratio                    n/a  -
+normalized_enthalpy                20.66  -
+
+Education only. Not machine settings. Not a safety clearance.

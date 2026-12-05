@@ -1,0 +1,173 @@
+{
+  "results": [
+    {
+      "case": "D01",
+      "material": "DEMO-STEEL-LIKE",
+      "alpha_m2_s": null,
+      "t_i_s": null,
+      "tau_s": null,
+      "ti_over_tau": null,
+      "l_d_um": null,
+      "pe": null,
+      "p_abs_W": null,
+      "i0_W_cm2": null,
+      "i0_MW_cm2": null,
+      "i_mean_W_cm2": null,
+      "e_line_J_mm": null,
+      "e_track_J_mm2": null,
+      "e_areal_J_mm2": null,
+      "ved_J_mm3": null,
+      "h_m_J_mm3": null,
+      "r_m": null,
+      "nh": null,
+      "checks": [
+        "IN003"
+      ]
+    },
+    {
+      "case": "D02",
+      "material": "DEMO-UNKNOWN",
+      "alpha_m2_s": null,
+      "t_i_s": null,
+      "tau_s": null,
+      "ti_over_tau": null,
+      "l_d_um": null,
+      "pe": null,
+      "p_abs_W": null,
+      "i0_W_cm2": null,
+      "i0_MW_cm2": null,
+      "i_mean_W_cm2": null,
+      "e_line_J_mm": null,
+      "e_track_J_mm2": null,
+      "e_areal_J_mm2": null,
+      "ved_J_mm3": null,
+      "h_m_J_mm3": null,
+      "r_m": null,
+      "nh": null,
+      "checks": [
+        "IN001"
+      ]
+    },
+    {
+      "case": "D03",
+      "material": "DEMO-STEEL-LIKE",
+      "alpha_m2_s": null,
+      "t_i_s": null,
+      "tau_s": null,
+      "ti_over_tau": null,
+      "l_d_um": null,
+      "pe": null,
+      "p_abs_W": null,
+      "i0_W_cm2": null,
+      "i0_MW_cm2": null,
+      "i_mean_W_cm2": null,
+      "e_line_J_mm": null,
+      "e_track_J_mm2": null,
+      "e_areal_J_mm2": null,
+      "ved_J_mm3": null,
+      "h_m_J_mm3": null,
+      "r_m": null,
+      "nh": null,
+      "checks": [
+        "IN002"
+      ]
+    },
+    {
+      "case": "D04",
+      "material": "DEMO-STEEL-LIKE",
+      "alpha_m2_s": null,
+      "t_i_s": null,
+      "tau_s": null,
+      "ti_over_tau": null,
+      "l_d_um": null,
+      "pe": null,
+      "p_abs_W": null,
+      "i0_W_cm2": null,
+      "i0_MW_cm2": null,
+      "i_mean_W_cm2": null,
+      "e_line_J_mm": null,
+      "e_track_J_mm2": null,
+      "e_areal_J_mm2": null,
+      "ved_J_mm3": null,
+      "h_m_J_mm3": null,
+      "r_m": null,
+      "nh": null,
+      "checks": [
+        "IN004"
+      ]
+    },
+    {
+      "case": "D05",
+      "material": "DEMO-STEEL-LIKE",
+      "alpha_m2_s": 5.063291139240506e-06,
+      "t_i_s": 9.999999999999999e-05,
+      "tau_s": 7.899999999999998e-05,
+      "ti_over_tau": 1.2658227848101267,
+      "l_d_um": 45.00351603704095,
+      "pe": 6.32,
+      "p_abs_W": 70.0,
+      "i0_W_cm2": 7957747.15459477,
+      "i0_MW_cm2": 7.957747154594769,
+      "i_mean_W_cm2": 3440391.594751169,
+      "e_line_J_mm": 0.25,
+      "e_track_J_mm2": 3.125,
+      "e_areal_J_mm2": 2.5,
+      "ved_J_mm3": null,
+      "h_m_J_mm3": 7.68275,
+      "r_m": null,
+      "nh": 13.976494350233205,
+      "checks": [
+        "IN007"
+      ]
+    },
+    {
+      "case": "D06",
+      "material": "DEMO-STEEL-LIKE",
+      "alpha_m2_s": 5.063291139240506e-06,
+      "t_i_s": 9.999999999999999e-05,
+      "tau_s": 7.899999999999998e-05,
+      "ti_over_tau": 1.2658227848101267,
+      "l_d_um": 45.00351603704095,
+      "pe": 6.32,
+      "p_abs_W": 198.0,
+      "i0_W_cm2": 7957747.15459477,
+      "i0_MW_cm2": 7.957747154594769,
+      "i_mean_W_cm2": 3440391.594751169,
+      "e_line_J_mm": 0.25,
+      "e_track_J_mm2": 3.125,
+      "e_areal_J_mm2": 2.5,
+      "ved_J_mm3": 83.33333333333334,
+      "h_m_J_mm3": 7.68275,
+      "r_m": 10.7383423904201,
+      "nh": 39.53351259065964,
+      "checks": [
+        "IN008"
+      ]
+    },
+    {
+      "case": "D07",
+      "material": "DEMO-STEEL-LIKE",
+      "alpha_m2_s": 5.063291139240506e-06,
+      "t_i_s": 6.2499999999999995e-06,
+      "tau_s": 3.0859374999999993e-07,
+      "ti_over_tau": 20.253164556962027,
+      "l_d_um": 11.250879009260238,
+      "pe": 0.395,
+      "p_abs_W": 70.0,
+      "i0_W_cm2": 2037183271.576261,
+      "i0_MW_cm2": 2037.183271576261,
+      "i_mean_W_cm2": 880740248.2562993,
+      "e_line_J_mm": 0.25,
+      "e_track_J_mm2": 50.0,
+      "e_areal_J_mm2": 2.5,
+      "ved_J_mm3": 83.33333333333334,
+      "h_m_J_mm3": 7.68275,
+      "r_m": 3.7963836733808427,
+      "nh": 894.4956384149251,
+      "checks": [
+        "IN009"
+      ]
+    }
+  ],
+  "notice": "Education only. Not machine settings. Not a safety clearance."
+}

@@ -1,0 +1,9 @@
+name                      rho       cp        k     Tm_C         Lf  note
+DEMO-STEEL-LIKE          7900      500       20     1430     270000  illustrative, not for design
+DEMO-AL-LIKE             2700      900      150      660     397000  illustrative, not for design
+DEMO-TI-LIKE             4400      550        7     1650     370000  illustrative, not for design
+CHECK IN006 error: DEMO-BAD-ROW: cp_J_kgK must be greater than 0
+CHECK IN006 error: DEMO-MISSING: missing column or value: k_W_mK
+CHECK IN006 error: DEMO-TEXT: not a number in cp_J_kgK: abc
+
+Education only. Not machine settings. Not a safety clearance.

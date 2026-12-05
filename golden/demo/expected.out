@@ -1,0 +1,28 @@
+CASE C01  DEMO-STEEL-LIKE  P 200.0 W  v 800.0 mm/s  d 80.0 um  A 0.35
+thermal_diffusivity            5.063e-06  m^2/s
+interaction_time               0.0001000  s
+thermal_time_constant          7.900e-05  s
+t_i/tau                            1.266  -
+diffusion_length                   45.00  um
+peclet_number                      6.320  -
+absorbed_power                     70.00  W
+peak_intensity                 7.958e+06  W/cm^2
+peak_intensity                     7.958  MW/cm^2
+mean_intensity                 3.440e+06  W/cm^2
+line_energy                       0.2500  J/mm
+track_fluence                      3.125  J/mm^2
+areal_energy_density               2.500  J/mm^2
+volumetric_energy_density          83.33  J/mm^3
+melt_enthalpy                      7.683  J/mm^3
+melt_energy_ratio                  3.796  -
+normalized_enthalpy                13.98  -
+
+C01  DEMO-STEEL-LIKE  VED 83.33 J/mm^3  NH 13.98  expected OK
+C02  DEMO-STEEL-LIKE  VED 41.67 J/mm^3  NH 9.883  expected OK
+C03  DEMO-AL-LIKE  VED 62.50 J/mm^3  NH 3.949  expected OK
+C04  DEMO-AL-LIKE  VED 31.25 J/mm^3  NH 2.792  expected OK
+C05  DEMO-TI-LIKE  VED 79.37 J/mm^3  NH 29.22  expected OK
+C06  DEMO-TI-LIKE  VED n/a J/mm^3  NH 20.66  expected OK
+6 case(s): 6 OK, 0 mismatch
+
+Education only. Not machine settings. Not a safety clearance.

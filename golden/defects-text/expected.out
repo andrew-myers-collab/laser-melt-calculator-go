@@ -1,0 +1,73 @@
+CASE D01  DEMO-STEEL-LIKE  P 200.0 W  v 800.0 mm/s  d 80.0 um  A 1.2
+CHECK IN003 error: absorptivity must be in (0, 1]
+
+CASE D02  DEMO-UNKNOWN  P 200.0 W  v 800.0 mm/s  d 80.0 um  A 0.35
+CHECK IN001 error: material not in materials file: DEMO-UNKNOWN
+
+CASE D03  DEMO-STEEL-LIKE  P 200.0 W  v 0.0 mm/s  d 80.0 um  A 0.35
+CHECK IN002 error: power, speed, and spot must be greater than 0
+
+CASE D04  DEMO-STEEL-LIKE  P 200.0 W  v 800.0 mm/s  d 80.0 um  A 0.35
+CHECK IN004 error: melt temperature must be above T0
+
+CASE D05  DEMO-STEEL-LIKE  P 200.0 W  v 800.0 mm/s  d 80.0 um  A 0.35
+CHECK IN007 warning: only one of hatch and layer given; VED is n/a
+thermal_diffusivity            5.063e-06  m^2/s
+interaction_time               0.0001000  s
+thermal_time_constant          7.900e-05  s
+t_i/tau                            1.266  -
+diffusion_length                   45.00  um
+peclet_number                      6.320  -
+absorbed_power                     70.00  W
+peak_intensity                 7.958e+06  W/cm^2
+peak_intensity                     7.958  MW/cm^2
+mean_intensity                 3.440e+06  W/cm^2
+line_energy                       0.2500  J/mm
+track_fluence                      3.125  J/mm^2
+areal_energy_density               2.500  J/mm^2
+volumetric_energy_density            n/a  J/mm^3
+melt_enthalpy                      7.683  J/mm^3
+melt_energy_ratio                    n/a  -
+normalized_enthalpy                13.98  -
+
+CASE D06  DEMO-STEEL-LIKE  P 200.0 W  v 800.0 mm/s  d 80.0 um  A 0.99
+CHECK IN008 warning: absorptivity outside the usual range for metals; check the source
+thermal_diffusivity            5.063e-06  m^2/s
+interaction_time               0.0001000  s
+thermal_time_constant          7.900e-05  s
+t_i/tau                            1.266  -
+diffusion_length                   45.00  um
+peclet_number                      6.320  -
+absorbed_power                     198.0  W
+peak_intensity                 7.958e+06  W/cm^2
+peak_intensity                     7.958  MW/cm^2
+mean_intensity                 3.440e+06  W/cm^2
+line_energy                       0.2500  J/mm
+track_fluence                      3.125  J/mm^2
+areal_energy_density               2.500  J/mm^2
+volumetric_energy_density          83.33  J/mm^3
+melt_enthalpy                      7.683  J/mm^3
+melt_energy_ratio                  10.74  -
+normalized_enthalpy                39.53  -
+
+CASE D07  DEMO-STEEL-LIKE  P 200.0 W  v 800.0 mm/s  d 5.0 um  A 0.35
+CHECK IN009 warning: spot or speed outside the range the README discusses
+thermal_diffusivity            5.063e-06  m^2/s
+interaction_time               6.250e-06  s
+thermal_time_constant          3.086e-07  s
+t_i/tau                            20.25  -
+diffusion_length                   11.25  um
+peclet_number                     0.3950  -
+absorbed_power                     70.00  W
+peak_intensity                 2.037e+09  W/cm^2
+peak_intensity                     2037.  MW/cm^2
+mean_intensity                 8.807e+08  W/cm^2
+line_energy                       0.2500  J/mm
+track_fluence                      50.00  J/mm^2
+areal_energy_density               2.500  J/mm^2
+volumetric_energy_density          83.33  J/mm^3
+melt_enthalpy                      7.683  J/mm^3
+melt_energy_ratio                  3.796  -
+normalized_enthalpy                894.5  -
+
+Education only. Not machine settings. Not a safety clearance.

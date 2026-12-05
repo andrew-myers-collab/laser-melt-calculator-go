@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "case": "C01",
+      "material": "DEMO-STEEL-LIKE",
+      "alpha_m2_s": 5.063291139240506e-06,
+      "t_i_s": 9.999999999999999e-05,
+      "tau_s": 7.899999999999998e-05,
+      "ti_over_tau": 1.2658227848101267,
+      "l_d_um": 45.00351603704095,
+      "pe": 6.32,
+      "p_abs_W": 70.0,
+      "i0_W_cm2": 7957747.15459477,
+      "i0_MW_cm2": 7.957747154594769,
+      "i_mean_W_cm2": 3440391.594751169,
+      "e_line_J_mm": 0.25,
+      "e_track_J_mm2": 3.125,
+      "e_areal_J_mm2": null,
+      "ved_J_mm3": null,
+      "h_m_J_mm3": 7.68275,
+      "r_m": null,
+      "nh": 13.976494350233205,
+      "checks": []
+    }
+  ],
+  "notice": "Education only. Not machine settings. Not a safety clearance."
+}

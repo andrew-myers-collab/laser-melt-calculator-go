@@ -1,0 +1,1 @@
+calc --material DEMO-TI-LIKE --power 150 --speed 700 --spot 70 --absorptivity 0.4 --hatch 90 --layer 30 --t0 900

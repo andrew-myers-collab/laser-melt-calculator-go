@@ -1,0 +1,8 @@
+# Build output
+/lasermelt
+/laser-melt-calculator-go
+*.exe
+*.test
+*.out.tmp
+demo-output.txt
+coverage.out

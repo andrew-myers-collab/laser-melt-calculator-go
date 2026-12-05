@@ -1,0 +1,1 @@
+calc --material DEMO-STEEL-LIKE --power 200 --speed 800 --spot 80 --absorptivity 0.35 --hatch 100 --layer 30
